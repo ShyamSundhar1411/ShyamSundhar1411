@@ -21,6 +21,12 @@ Backend & distributed systems engineer. I build developer tools, production pipe
 
 # 🚀 What I've Built
 
+**[Topple](https://topple.shyamsundhar.com)** · `TypeScript` `three.js`
+Playable 3D diagrams of systems that change over time. Describe a system in a few lines of text and get a scene readers can play, scrub, break and embed, for explaining outages, AI agents and request flows. The player is open source on npm as [`topple-player`](https://www.npmjs.com/package/topple-player).
+
+**[Infera](https://infera.shyamsundhar.com)** · `TypeScript` `Next.js`
+Machine learning and statistics you can play with: 20 algorithms written from scratch that train live on points you place, 13 probability distributions, and 19 hands-on labs from Bayes' theorem to MCMC.
+
 **[git-automater](https://github.com/ShyamSundhar1411/git-automater)** · `Rust`
 Interactive Git CLI — guided Conventional Commits, license & `.gitignore` generation, branch and remote managers. **10,000+ downloads on crates.io.**
 
@@ -32,6 +38,16 @@ Cloud-free Android password manager — encrypted local Room vault, biometric un
 
 **[My-ML-Notebooks](https://github.com/ShyamSundhar1411/My-ML-Notebooks)** · `Jupyter`
 Paper replications from scratch — Transformer, Vision Transformer — plus vision, NLP and time-series projects.
+
+---
+
+# 📄 Selected Publications
+
+- **Enhancing Disease Detection With Weight Initialization and Residual Connections Using LeafNet for Groundnut Leaf Diseases**, *IEEE Access*, 2024 · [doi:10.1109/ACCESS.2024.3422311](https://doi.org/10.1109/ACCESS.2024.3422311)
+- **Enhancing leaf disease classification using GAT-GCN hybrid model**, *Frontiers in Plant Science*, 2025 · [doi:10.3389/fpls.2025.1569821](https://doi.org/10.3389/fpls.2025.1569821)
+- **Ground water quality assessment and forecasting using attention-based mechanisms**, *Environmental Sciences Europe*, 2025 · [doi:10.1186/s12302-025-01216-4](https://doi.org/10.1186/s12302-025-01216-4)
+
+More on [Google Scholar](https://scholar.google.com/citations?user=-HEo6dIAAAAJ&hl=en).
 
 ---
 
