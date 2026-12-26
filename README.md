@@ -21,6 +21,9 @@ Backend & distributed systems engineer. I build developer tools, production pipe
 
 # 🚀 What I've Built
 
+**[Recensio](https://shyamsundhar1411.github.io/recensio/)** · `Python` · [PyPI](https://pypi.org/project/recensio/)
+A bitemporal ledger for RAG. Your retriever answers with the version of a document that was in force on a date, and with what was known at a given time, so superseded or later-corrected text never reaches the model. Wraps an existing vector store (Chroma, Qdrant, SQL) in one line, and ships an MCP server with history, diff and impact tools for AI agents. MIT licensed.
+
 **[Topple](https://topple.shyamsundhar.com)** · `TypeScript` `three.js`
 Playable 3D diagrams of systems that change over time. Describe a system in a few lines of text and get a scene readers can play, scrub, break and embed, for explaining outages, AI agents and request flows. The player is open source on npm as [`topple-player`](https://www.npmjs.com/package/topple-player).
 
